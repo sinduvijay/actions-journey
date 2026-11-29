@@ -1,7 +1,6 @@
 name: notify
 on:
-  workflow_call
-
+  workflow_call:
     inputs:
       environment:
         type: string
