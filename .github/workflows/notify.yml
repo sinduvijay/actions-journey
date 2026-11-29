@@ -1,0 +1,19 @@
+name: notify
+on:
+  workflow_call
+
+    inputs:
+      environment:
+        type: string
+        required: true
+    secrets:
+      NOTIFY_TOKEN:
+         required: true
+jobs:
+  job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: first step
+        uses: actions/checkout@v4
+      - name: second
+        run: echo " ${{ inputs.environment }} "
